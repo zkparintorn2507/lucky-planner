@@ -1,0 +1,2 @@
+ฟอนต์ Inter และ IBM Plex Sans Thai ใช้สัญญาอนุญาต SIL Open Font License 1.1 (https://openfontlicense.org)
+ไอคอน Lucide ใช้สัญญาอนุญาต ISC (https://lucide.dev/license)
